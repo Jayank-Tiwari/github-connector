@@ -26,7 +26,7 @@ Make sure you have the following installed:
 ## 📥 Clone the Repository
 
 ```bash
-git clone https://github.com/jayank-tiwari/github-connector.git
+git clone https://github.com/Jayank-Tiwari/github-connector.git
 cd github-connector
 ```
 
